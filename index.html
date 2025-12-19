@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Campus Route Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Campus Route Finder</h1>
+
+  <div class="controls">
+    <label>Start:
+      <select id="start">
+        <option>Main Gate</option>
+        <option>Library</option>
+        <option>Cafeteria</option>
+        <option>Admin Block</option>
+        <option>Hostel</option>
+        <option>Lecture Hall 1</option>
+        <option>Lecture Hall 2</option>
+        <option>Auditorium</option>
+        <option>Placement Cell</option>
+        <option>Sports Complex</option>
+      </select>
+    </label>
+
+    <label>End:
+      <select id="end">
+        <option>Main Gate</option>
+        <option>Library</option>
+        <option>Cafeteria</option>
+        <option>Admin Block</option>
+        <option>Hostel</option>
+        <option>Lecture Hall 1</option>
+        <option>Lecture Hall 2</option>
+        <option>Auditorium</option>
+        <option>Placement Cell</option>
+        <option>Sports Complex</option>
+      </select>
+    </label>
+
+    <button id="findRouteBtn">Find Route</button>
+  </div>
+
+  <div class="map-container">
+    <svg id="connections" class="connections"></svg>
+
+    <!-- Buildings -->
+    <div class="building" id="Main Gate">Main Gate</div>
+    <div class="building" id="Library">Library</div>
+    <div class="building" id="Cafeteria">Cafeteria</div>
+    <div class="building" id="Admin Block">Admin Block</div>
+    <div class="building" id="Hostel">Hostel</div>
+    <div class="building" id="Lecture Hall 1">Lecture Hall 1</div>
+    <div class="building" id="Lecture Hall 2">Lecture Hall 2</div>
+    <div class="building" id="Auditorium">Auditorium</div>
+    <div class="building" id="Placement Cell">Placement Cell</div>
+    <div class="building" id="Sports Complex">Sports Complex</div>
+
+    <div class="person" id="person">🔵</div>
+  </div>
+
+  <p id="result"></p>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
